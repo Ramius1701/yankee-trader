@@ -81,6 +81,7 @@ LONG show)
           get_player(s,s->me);
           fr = s->rec.plr.figs;
           it = 2;
+          s->mvpln_rr = 0.0f;          /* stays so without fighters          */
           yt_rndrp(s,&s->mvpln_rr,&fr,it);
           s->rec.plr.figs = ssub(s->rec.plr.figs,s->mvpln_rr);
           put_player(s,s->me);
@@ -88,8 +89,8 @@ LONG show)
                yt_fmt(s,lz,sizeof(lz),Y0180,strs(s->mvpln_rr));
                yt_line(s,Y0181,lz);
                yt_news(s,Y0060,s->alias,lz);
-               *failed = 1;
           }
+          *failed = 1;                 /* no planet left to move on          */
           return;
      }
      if (plrec - s->prtend == 1) {
