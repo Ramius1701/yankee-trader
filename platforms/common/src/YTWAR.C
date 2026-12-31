@@ -902,6 +902,7 @@ VOID
 yt_xanat(                              /* Xannor missile attack              */
 YTSES *s)
 {
+     LONG frmsc;
      LONG nsect;
      LONG svplr;
      FLOAT aimsc;
@@ -934,7 +935,8 @@ YTSES *s)
           aimsc = (FLOAT)s->cursec;
      }
      yt_hline(s,Y0137,strs(nmisl),strs(aimsc));
-     yt_missl(s,&s->xansec,&aimsc,&nmisl);
+     frmsc = s->xansec;                /* yt_missl changes it at a hole      */
+     yt_missl(s,&frmsc,&aimsc,&nmisl);
      s->me = svplr;
      ytu_copy(s->alias,sizeof(s->alias),svnam);
      s->shpclk[IDX(s->me)] = svclk;
