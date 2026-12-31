@@ -31,10 +31,19 @@ static YTSES ses;
 INT
 main(VOID)
 {
+     FLOAT today;
+
      con_start(&ses,-1);
      if (!con_game()) {
           con_line("ERROR! DATA FILES NOT FOUND!");
           con_stop(1);
+     }
+     get_config(&ses);
+     ses.year = (LONG)ses.rec.cfg.year;
+     yt_daynm(&ses,&today,ses.year);
+     if (ses.rec.cfg.x11 == today) {   /* YTCONFIG can allow it again        */
+          con_line("Maintenance not needed!");
+          con_stop(0);
      }
      ytmaint_run(&ses);
      con_stop(0);
