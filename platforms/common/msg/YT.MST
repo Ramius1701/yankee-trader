@@ -1,0 +1,861 @@
+; Yankee Trader 3.6: every text of the game.
+; Format: ID {text}.  %s is replaced by a value, %% prints one %.
+; \nnn is a character by its octal code; \{ \} \\ are the characters themselves.
+; Characters above 127 are IBM code page 437.  New texts go at the end.
+
+Y0001 {YTMerg2 1.15 Untrapped Error ERL=%s ERR=%s Date >%s %s}
+Y0002 {Command Repeated%s times -+- Ctrl-R to Re-use -+- Ctrl-X to cancel.}
+Y0003 {Command Saved -+- Ctrl-R to Re-use -+- Ctrl-X to cancel.}
+Y0004 {Ctrl-X to Stop}
+Y0005 {[ENTER] for more, [E] to end, or [NS] for Non-stop }
+Y0006 {\007YOUR ACCESS TO THIS GAME HAS BEEN REVOKED!\007}
+Y0007 {Please contact your sysop %s %s.}
+Y0008 {}
+Y0009 {}
+Y0010 {}
+Y0011 {}
+Y0012 {Time Left:%s}
+Y0013 {*[ Press any Key ]*}
+Y0014 {Yankee Trader}
+Y0015 {By Alan Davenport}
+Y0016 {Copyright (c) 1989,1990,1991,1992,1993,1994 Alan Davenport}
+Y0017 {}
+Y0018 {You have been on today.}
+Y0019 {-=*=- %s %s Logged on -=*=-}
+Y0020 {You have been killed by }
+Y0021 {%sThe Xannor!}
+Y0022 {%smercenaries!}
+Y0023 {%sa deleted player.}
+Y0024 {You managed to kill yourself on your last time on.}
+Y0025 {You will be allowed to play again tomorrow!}
+Y0026 {%s destroyed your ship!}
+Y0027 {Your ship has been built.}
+Y0028 {Special clearance sale! The Trader's Guild is selling %s for%s%% off!}
+Y0029 {Holds}
+Y0030 {Fighters}
+Y0031 {Shields}
+Y0032 {Ground Forces}
+Y0033 {Scanning Starmap Database...}
+Y0034 {Owned ports show the name of the owner preceeded by a ">".}
+Y0035 {Distance:%s}
+Y0036 { Ore @}
+Y0037 { Org @}
+Y0038 { Equ @}
+Y0039 {Sector:%s}
+Y0040 {** Earth **}
+Y0041 {More? [Y]es [N]o [+] Continuous [Y] }
+Y0042 {*** You can't get there without going someplace you dont want to!}
+Y0043 {[ Sensors Activated ]}
+Y0044 {** Space-time disruption detected! **}
+Y0045 {** WARNING! SECTOR HAS%s MINES! **}
+Y0046 {Port: %s, Selling: %s}
+Y0047 {Planet: %s * Forces:%s}
+Y0048 {You detect the shimmering of a cloaking device!}
+Y0049 {Other Ships: }
+Y0050 { - Team:%s}
+Y0051 { - Fighters:%s - Shields:%s}
+Y0052 {Fighters in sector:}
+Y0053 {%s (Belong to }
+Y0054 {The Xannor}
+Y0055 {%s%s)}
+Y0056 {Mercenaries}
+Y0057 {%sYOU)}
+Y0058 { Team [%s]}
+Y0059 {Warps lead to:}
+Y0060 {%s%s}
+Y0061 {[ Pause ]}
+Y0062 {[ End Sensor Scan ]}
+Y0063 {*** WARNING! ***}
+Y0064 { Danger Scanner has detected the following in sector%s!}
+Y0065 {** Space-time disruption! **}
+Y0066 {**%s SECTOR MINES! **}
+Y0067 {***%s Fighters Belonging to }
+Y0068 { * Team [%s]}
+Y0069 {*** WARP DRIVE DEACTIVATED ***}
+Y0070 {Equ -> }
+Y0071 {Org -> }
+Y0072 {Ore -> }
+Y0073 { *-[ End of List ]-*}
+Y0074 {Profit of%s}
+Y0075 { บ }
+Y0076 {More? [Y/n] }
+Y0077 {The titles to%s ports of %s's are now yours!}
+Y0078 {  -  %s was killed!}
+Y0079 {  -  %s killed %s}
+Y0080 {  -  Took%s ports from %s}
+Y0081 {You destroyed the ship and salvaged the following:}
+Y0082 { *** %s salvaged the following from %s's ship:}
+Y0083 {  -  Credits:%s}
+Y0084 {  -  Cruise Missiles:%s}
+Y0085 {  -  Plasma Bolts:%s}
+Y0086 {  -  Ground Forces:%s}
+Y0087 {  -  Sector Mines:%s}
+Y0088 {  - %s empty holds}
+Y0089 {  - %s holds of ore}
+Y0090 {  - %s holds of organics}
+Y0091 {  - %s holds of equipment}
+Y0092 {  -  NOTHING!}
+Y0093 {** Sector is Mined!! **}
+Y0094 {%s hit sector mines in sector%s!}
+Y0095 {There are%s mines here!%s EXPLODE!}
+Y0096 {Shields disintegrated!}
+Y0097 {Shields down to%s units!}
+Y0098 {Danger scanner destroyed!}
+Y0099 {Lost%s fighters!}
+Y0100 {Lost%s%% cloak!}
+Y0101 {Lost%s Missiles!}
+Y0102 {Lost%s mines!}
+Y0103 {Lost%s holds of ore!}
+Y0104 {Lost%s holds of organics!}
+Y0105 {Lost%s holds of equipment!}
+Y0106 {Lost%s empty holds!}
+Y0107 {Shields reduced to%s units!}
+Y0108 {Loading course into misile targeting computer.}
+Y0109 {*** Tracking Report ***}
+Y0110 {Missles self destructed!}
+Y0111 {The missiles are deflected by a black hole in sector%s!}
+Y0112 {The Union Police have destroyed the Missiles!}
+Y0113 {THEM}
+Y0114 {Sector:%s defended by %s with%s fighters.}
+Y0115 {The Missiles destroyed%s fighters!}
+Y0116 {%s's Missiles destroyed%s fighters in sector%s!}
+Y0117 {The missiles hit%s SECTOR MINES in sector%s!}
+Y0118 {%s's Missiles hit sector mines in sector%s!}
+Y0119 {The missile%s destroyed%s mine%s!}
+Y0120 { missiles attacked %s in%s reducing}
+Y0121 {%s's%s}
+Y0122 {The%s}
+Y0123 {shields to%s units and destroying%s fighters!}
+Y0124 {%s was destroyed!}
+Y0125 {*** WARNING, %s had sector mines!}
+Y0126 {NOT attacking friendly planet "%s"!}
+Y0127 { Missiles attacked planet %s in sector%s!}
+Y0128 {Ground forces reduced to%s!}
+Y0129 {Productivity reduced by%s units to%s units!}
+Y0130 {The planet was destroyed!!}
+Y0131 {*** End of Report ***}
+Y0132 {Anti-Cloaking device activated!}
+Y0133 {Waves of electromagnetic disruption flood the galaxy...}
+Y0134 {%s is uncloaked!}
+Y0135 {Too bad noone was cloaked anyhow!}
+Y0136 {...the effect fades.}
+Y0137 {The Xannor have launched%s missiles at sector%s!}
+Y0138 {Fighters remaining:%s}
+Y0139 {Shields reduced to:%s}
+Y0140 {%s shot back with%s missiles at }
+Y0141 {%syou!}
+Y0142 {%s%s!}
+Y0143 { * EMERGENCY WARP ENGAGED! * }
+Y0144 {You enter a wormhole as your engines build up to emergency power!}
+Y0145 {     * Engine Temperature *}
+Y0146 {[ Normal ][ Danger ][ Overheat ]}
+Y0147 {================================}
+Y0148 {[}
+Y0149 {*}
+Y0150 {MELT DOWN!}
+Y0151 {Your engines are disabled!}
+Y0152 {It will take a solar day to repair them.}
+Y0153 {You are stranded in sector%s.}
+Y0154 {You sigh in relief as you look at your scanner and find yourself in}
+Y0155 {sector%s. However, it takes you%s turns to recharge your engines!}
+Y0156 {[PAUSE]}
+Y0157 {Collect 1,000,000 credits bonus!}
+Y0158 {Congratulations go to %s who defeated the Xannor HQ!!!}
+Y0159 {The Mercenary}
+Y0160 {Loading course into targeting computer.}
+Y0161 {Plasma bolts targeted... firing%s megawatts!}
+Y0162 {Firing%s!}
+Y0163 {* Tracking Report *}
+Y0164 {Bolt entering sector%s.%s Megawatts remaining.}
+Y0165 {The plasma bolt is deflected by a black hole in sector%s to sector%s!}
+Y0166 {The plasma bolts destroyed%s fighters!}
+Y0167 {%s's plasma bolts destroyed%s fighters in sector%s!}
+Y0168 {%s's Plasma Bolts hit sector mines in sector%s!}
+Y0169 { plasma bolts destroyed%s mines in sector%s!}
+Y0170 { plasma bolts hit %s in%s reducing}
+Y0171 {YOU were destroyed!}
+Y0172 { plasma bolts hit planet %s in sector%s!}
+Y0173 {Ground forces reduced by%s units to%s!}
+Y0174 {Plasma bolts dissipated.}
+Y0175 {No way! We don't want no trouble from no Xannor %s!}
+Y0176 {(Xannoron Movers, We're MOVEers not FIGHTers.)}
+Y0177 {There is already a planet in that sector!}
+Y0178 {The stress was too much! PLANET %s EXPLODED!}
+Y0179 { *** Planet %s EXPLODED while being moved by %s!!!}
+Y0180 { lost%s fighters in the explosion!}
+Y0181 {You%s}
+Y0182 {The Wanderer vanishes from your sensors!}
+Y0183 {%s moved! (Xannoron Movers, we move anyTHING, anyWHERE!)}
+Y0184 {This planet has no governor! Hail to the new planetary governor!!}
+Y0185 {Due to the unrest caused by the lack of planetary govornment, }
+Y0186 {ground forces have been reduced to%s from%s!}
+Y0187 {This is space traffic control at planet %s}
+Y0188 {Permission to land is }
+Y0189 {DENIED!}
+Y0190 { +++ %s attacked planet %s with%s ground forces!}
+Y0191 {Forces engaging!}
+Y0192 {Your forces remaining  :%s!}
+Y0193 {Ground forces remaining:%s!}
+Y0194 {Planetary defenses destroyed!}
+Y0195 { +++ %s}
+Y0196 {You've captured the planet!}
+Y0197 { +++ %s captured planet %s!}
+Y0198 {Attack Failed! Ground Forces remaining:%s!}
+Y0199 {Scanning...}
+Y0200 {Planet: %s Sector:%s}
+Y0201 {None found!}
+Y0202 {Profits of a two way trade to ports in adjacent sectors.}
+Y0203 {NO trading port in your sector!}
+Y0204 {No ports you can trade with in adjacent sectors!}
+Y0205 {Team  : None}
+Y0206 {Team  :%s, %s}
+Y0207 {You are the Captain of team%s!}
+Y0208 {Your team has no captain! You've been promoted to Captain!}
+Y0209 {Congratulations Captain! See Team Menu for your new options!}
+Y0210 {Your Team Captain is: %s!}
+Y0211 { *** %s QUIT your team on %s at %s!}
+Y0212 { *** %s joined your team on %s at %s!}
+Y0213 { *** %s entered invalid password for your team: %s!}
+Y0214 {%s destroyed%s of your fighters!}
+Y0215 {Log of messages sent/recieved.}
+Y0216 {Checking for Radio Messages.}
+Y0217 {Message to: }
+Y0218 { * From: }
+Y0219 {The Mercenaries}
+Y0220 {[Pause]}
+Y0221 {None Found.}
+Y0222 {.}
+Y0223 {Y a n k e e   T r a d e r   S c o r e b o a r d}
+Y0224 {Last updated at: %s %s}
+Y0225 {Rank  Rank%%        Score        Team   Ports   Player}
+Y0226 {==== ======= ================= ====== ======= ================================}
+Y0227 {None}
+Y0228 {T e a m   R a n k i n g s}
+Y0229 {Rank  Rank%%        Score        Team   Team Name}
+Y0230 {==== ======= ================= ====== ========================================}
+Y0231 {N o n  -  H u m a n   P l a y e r s}
+Y0232 {    The Xannor       Rank%%     The Mercenaries   Rank%%}
+Y0233 {================== =========  ================= =======}
+Y0234 {Sorry, The supreme ruler has banned all gambling!}
+Y0235 {You may play%s times daily.}
+Y0236 {You will be allowed to play again tomorrow.}
+Y0237 {You've played%s times already.}
+Y0238 {That's not 6 digits!}
+Y0239 {Please enter NUMBERS only!}
+Y0240 {The Galactic Lottery Computer picked: }
+Y0241 {Sorry, you didn't win this time.}
+Y0242 {You matched}
+Y0243 { digits and won}
+Y0244 { credits!}
+Y0245 {%s won%s credits in the lottery!}
+Y0246 {You don't OWN any ports!!!}
+Y0247 {Sending out armored cargo ships to}
+Y0248 {Checking galactic bank statement for}
+Y0249 { ports with credits...}
+Y0250 { Credits:%s}
+Y0251 { Total:%s}
+Y0252 {Total ports...:%s}
+Y0253 {With credits..:%s}
+Y0254 {Barren ports..:%s}
+Y0255 {Total credits.:%s}
+Y0256 {You collected a total of%s credits.}
+Y0257 {You have%s credits in your port accounts.}
+Y0258 {Sound }
+Y0259 {%sON}
+Y0260 {%sOFF}
+Y0261 {[ Info ]}
+Y0262 {Name  : %s}
+Y0263 {Time  :%s}
+Y0264 {ษอออออออออออออออออออออออออหออออออออออออออออออออออป}
+Y0265 {บ Credits.. :%s}
+Y0266 {บ Sector....... :%s}
+Y0267 {บ}
+Y0268 {บ Turns.... :%s}
+Y0269 {บ Holds........ :%s}
+Y0270 {บ Fighters. :%s}
+Y0271 {บ Ore.......... :}
+Y0272 {บ Mines.... :%s}
+Y0273 {บ Organics..... :}
+Y0274 {บ Missiles. :%s}
+Y0275 {บ Equipment.... :}
+Y0276 { NONE}
+Y0277 { Installed}
+Y0278 {บ Scanner.. :%s}
+Y0279 {บ Ports Owned.. :%s}
+Y0280 {บ Shields.. :%s}
+Y0281 { FAIL}
+Y0282 {บ Cloak Energy. :%s}
+Y0283 {บ Forces... :%s}
+Y0284 {บ Plasma Bolts. :%s}
+Y0285 {ศอออออออออออออออออออออออออสออออออออออออออออออออออผ}
+Y0286 {*** RADIO MESSAGE FROM SPY %s! The following was found in sector%s:}
+Y0287 {The spy detected the shimmering of a cloaking device!}
+Y0288 {Generating ScoreBoard}
+Y0289 {}
+Y0290 {Returning to %s...}
+Y0291 {Initializing...}
+Y0292 {Welcome %s!}
+Y0293 {Entering a new player...}
+Y0294 {I'm sorry but the game is full. Try again tomorrow.}
+Y0295 {***%s %s: New player not allowed - game full.}
+Y0296 {Notice: If your ship is dead and you have not played for%s}
+Y0297 {days, it will be deleted to make room for someone else.}
+Y0298 {-=*=- %s %s New Player Entered -=*=-}
+Y0299 {Your ship has been destroyed!}
+Y0300 {[ Press any Key ]}
+Y0301 {<Quit>}
+Y0302 {Are you sure (Y/N)? }
+Y0303 {Time:%sMain Command (?=Help)? }
+Y0304 {<Display>}
+Y0305 {<Instructions>}
+Y0306 {<Help>}
+Y0307 {[ENTER] - Re-display sector}
+Y0308 {$ - Take Credits from your ports}
+Y0309 {! - Launch a Cruise Missile}
+Y0310 {A - <A>ttack a player's ship}
+Y0311 {B - <B>uy a Port}
+Y0312 {C - Ship's <C>omputer}
+Y0313 {D - <D>rop a Sector mine}
+Y0314 {F - Take or leave <F>ighters}
+Y0315 {G - Initiate <G>enesis}
+Y0316 {I - <I>nfo on your ship}
+Y0317 {L - <L>and on or create a planet}
+Y0318 {M - <M>ove to another sector}
+Y0319 {N - Re<N>ame Port}
+Y0320 {P - Dock at a <P>ort (and trade)}
+Y0321 {Q - <Q>uit game}
+Y0322 {S - <S>ensors}
+Y0323 {T - <T>eam menu}
+Y0324 {V - <V>ersion Info}
+Y0325 {W - Emergency <W>arp}
+Y0326 {X - Sound Effects On/Off}
+Y0327 {Z - Instructions}
+Y0328 {+ - Fire Plasma Bolt}
+Y0329 {String commands by seperating them with a semicolons (;).}
+Y0330 {To place an EXTRA 'hit enter' in a string, use an extra ';'.}
+Y0331 {Save a command string by placing a '/' at the end.}
+Y0332 {Then hit Control-R to [R]eplay the saved command.}
+Y0333 {You may repeat any command up to 20 times by putting}
+Y0334 {a /R# at the end of your command. Replace the '#' with}
+Y0335 {Warps lead to}
+Y0336 {Move to which sector? }
+Y0337 {That was quick! Felt like we didn't even move!}
+Y0338 {Move into sector%s? [y/N] }
+Y0339 {Cloak at%s%%}
+Y0340 { WARNING! CLOAK EXPIRED!}
+Y0341 {One Turn Deducted,%s left.}
+Y0342 {You are a new player.}
+Y0343 {Enter the FULL alias you wish to use in the game.}
+Y0344 {Press [ENTER] to use your real name.}
+Y0345 {-+> }
+Y0346 {That ALIAS is NOT allowed. Please choose another.}
+Y0347 {I'm sorry %s, but that Alias is already in use.}
+Y0348 {%s %s a.k.a. %s}
+Y0349 {Is this OK (Y/[N])? }
+Y0350 {A *-BLACK HOLE-* grabs you!}
+Y0351 {Fighters:%s /%s}
+Y0352 {Option? (A,B,D,I,Q,S,T,W,?=Help):? }
+Y0353 {Invalid command.}
+Y0354 {A - <A>ttack}
+Y0355 {B - <B>ribe Fighters}
+Y0356 {D - <D>rop a Mine}
+Y0357 {I - <I>nformation about your ship}
+Y0358 {Q - <Q>uit the game}
+Y0359 {S - Display <S>ector}
+Y0360 {T - <T>eam Menu}
+Y0361 {<Attack>}
+Y0362 {You don't have any fighters!}
+Y0363 {Attack with how many fighters? }
+Y0364 {You only have%s!}
+Y0365 {RADIO MESSAGE COMING IN!}
+Y0366 {This is the captain of the fighter group in sector%s}
+Y0367 {WE WISH TO SURRENDER!!!}
+Y0368 {Will you accept our surrender? [Y]/N -=>}
+Y0369 {Whee fyte to the deeth hoo-man slyme!}
+Y0370 {We'll DIE before joining with a slyme like you %s!}
+Y0371 { We join your forces!}
+Y0372 {%s fighters in sector%s surrendered to %s}
+Y0373 {%s fighters surrendered!}
+Y0374 { You lost%s fighter(s)}
+Y0375 { You destroyed%s enemy fighters.}
+Y0376 {Fighters gone! Enemy attacking your ship!}
+Y0377 {%s destroyed%s fighters belonging to %s}
+Y0378 {%s turns bonus for destroying%s Xannor!!}
+Y0379 {Collect%s}
+Y0380 {%s collected%s}
+Y0381 {You defeated all the fighters and have%s left.}
+Y0382 {We don't accept no Bribes %s!}
+Y0383 {Scram %s, This planet is OURS!}
+Y0384 {We just want your miserable life %s!}
+Y0385 {We MAY join up if you pay us enough %s!}
+Y0386 {You have%s credits. How much do you offer? -+>}
+Y0387 {You insult us %s! Prepare to DIE!}
+Y0388 {Good Deal! We join up with you!}
+Y0389 {This is a desperate move! Your engines will be drained and will take time}
+Y0390 {to recharge! You also risk a melt down! Are you sure you wish to do this?}
+Y0391 {[y/N] -=> }
+Y0392 {<Drop/Take Fighters>}
+Y0393 {You can't leave fighters in the Union (sectors 1-7)}
+Y0394 {There are already fighters in this sector!}
+Y0395 {You have%s fighters available.}
+Y0396 {Defend this sector with how many? }
+Y0397 {You don't have that many!}
+Y0398 {Done.  You have%s fighters left.}
+Y0399 {You don't HAVE any!}
+Y0400 {The Union doesnt like the home 7 sectors mined!}
+Y0401 {You have%s mines. Drop how many? [0] -=>}
+Y0402 {Sector%s is now mined!}
+Y0403 { cruise missile }
+Y0404 { plasma bolt }
+Y0405 {You dont have any!}
+Y0406 {You have%s. Send your%sto what sector? [ 1 to%s ] ?}
+Y0407 {Invalid Sector number!}
+Y0408 {Send how many? [0] ?}
+Y0409 {You dont have that many!}
+Y0410 {NOT attacking team member %s!}
+Y0411 {Attack %s (Y/N)[Y]? }
+Y0412 {There's no one here!}
+Y0413 {You have%s. Use how many fighters? [0] }
+Y0414 {You lost%s fighter(s),%s remain.}
+Y0415 {You destroyed%s enemy fighters,%s remain.}
+Y0416 {Fighters eliminated! Attacking the ship!}
+Y0417 {  -  %s had sector mines! They EXPLODED!}
+Y0418 {Commerce report for Earth: %s %s}
+Y0419 {----------------------*--------*------------}
+Y0420 {         ITEM         *  COST  * CAN AFFORD}
+Y0421 {[1] Cloak Energy}
+Y0422 {*%s }
+Y0423 {*%s}
+Y0424 {[2] Cargo Holds}
+Y0425 {[3] Fighters}
+Y0426 {[4] Play Lottery}
+Y0427 {* 5}
+Y0428 {[5] Danger Scanner}
+Y0429 {[6] Anti-Cloak Device}
+Y0430 {[7] Ground Forces}
+Y0431 {[8] Shield Power}
+Y0432 {[9] Hire Spies (Each)}
+Y0433 {This port is owned by: }
+Y0434 {YOU, Credits:%s}
+Y0435 {Commerce report for %s: %s %s}
+Y0436 { Items         Status      # units    in holds   Cost}
+Y0437 {  Buying }
+Y0438 {  Selling}
+Y0439 {    %s}
+Y0440 {No port here!}
+Y0441 {Earth}
+Y0442 {You already OWN this port %s!}
+Y0443 {This port is for sale for%s credits. You have%s credits.}
+Y0444 {Come back when you can afford it!}
+Y0445 {You may buy it from %s if you wish.}
+Y0446 {Do you wish to buy it? [y/N]}
+Y0447 {Sold!}
+Y0448 {Credits transferred to %s's account!}
+Y0449 {%s bought your port "%s" in%s for%s credits}
+Y0450 {Congratulations %s! When others trade at your port their CREDITS}
+Y0451 {will go into the port treasury for you to take out later!}
+Y0452 {This isn't your port!}
+Y0453 {Can't rename Earth!}
+Y0454 {<Port>}
+Y0455 {Docking, }
+Y0456 {We don't want your goods and you can't buy ours %s!}
+Y0457 {You have%s credits and%s empty cargo holds.}
+Y0458 {[I] Ship Info -=*=- [0] Leave Port}
+Y0459 {Credits:%s -=*=- Buy Which Item? -=>}
+Y0460 {INAVLID CHOICE!}
+Y0461 {You dont need any holds.}
+Y0462 {You need%s holds.}
+Y0463 {Buy how many holds? [0]? }
+Y0464 {You don't need that many!}
+Y0465 {Buy how many fighters? [0]? }
+Y0466 {You can't afford a lottery ticket!}
+Y0467 {Welcome to the Intergalactic Pick-6 Lottery!}
+Y0468 {Enter a 6 digit number for the lottery computer -+>}
+Y0469 {Cloak energy is down by%s%%.}
+Y0470 {Buy how many points of Cloak Energy? (0 -%s) [%s ] ?}
+Y0471 {You can't have over 100%% cloak!}
+Y0472 {You already HAVE a Danger Scanner!}
+Y0473 {You cannot afford a Danger Scanner!}
+Y0474 {Danger Scanner installed in your ship!}
+Y0475 {Anti-Cloaking Device works for this logon only. Buy one? [y/N]}
+Y0476 {Hit [Enter]}
+Y0477 {Buy how many ground force units? [0]? }
+Y0478 {Buy how much shield power? [0]? }
+Y0479 { more}
+Y0480 {You have%s spies active already.}
+Y0481 {Hire how many%s spies? [0]? }
+Y0482 {Max spies allowed is 3!}
+Y0483 {Start spy #%s in what sector?}
+Y0484 {You do not have enough credits!}
+Y0485 {sell}
+Y0486 {We are %sing up to%s.  You have%s in your holds.}
+Y0487 {How many holds of }
+Y0488 {Organics}
+Y0489 {Equipment}
+Y0490 {%s do you want to %s [%s ]? }
+Y0491 {don't have}
+Y0492 {don't need}
+Y0493 {We %s that much!}
+Y0494 {You don't have enough cargo holds.}
+Y0495 {can't afford}
+Y0496 {You %s that much!}
+Y0497 {We're not selling that many.}
+Y0498 {We don't want that many.}
+Y0499 {You don't have that much!}
+Y0500 {Agreed,%s units.}
+Y0501 {We'll sell them for}
+Y0502 {We'll buy them for}
+Y0503 {%s%s credits.}
+Y0504 {Do you agree? [Y/n] }
+Y0505 {Never mind!}
+Y0506 {We'll take them!}
+Y0507 {It's Yours!}
+Y0508 {This port is called: "%s".}
+Y0509 {Press [ENTER] to keep same name.}
+Y0510 {Please enter a NAME for your port.}
+Y0511 {-=> }
+Y0512 {"%s" Is this OK? [y/N]}
+Y0513 {Planet: %s}
+Y0514 { Item           Production     Amount    In Holds}
+Y0515 {Moving planets costs 10 turns per sector.}
+Y0516 {Move planet to what sector? }
+Y0517 {Hey, look out the window dummy!}
+Y0518 {Valid sector numbers are from 1 to%s!}
+Y0519 {The shortest path from sector%s to sector%s is:}
+Y0520 {Distance is%s and will take%s turns.}
+Y0521 {Not enough turns left to move the planet that far!}
+Y0522 {You have%s turns left.}
+Y0523 {Move the planet? (Y/[N])}
+Y0524 {Planet thrusters engaged.}
+Y0525 {Moving to sector:}
+Y0526 {Drop how many ground force units on the planet?%s Available ->}
+Y0527 {Insuficient forces!}
+Y0528 {Ground force strength now at%s units!}
+Y0529 {<Land/Create planet>}
+Y0530 {Sensors report ground forces of%s units. You have%s.}
+Y0531 {Do you wish to try to force a landing? [y/N] }
+Y0532 {There is no planet in this sector.}
+Y0533 {You have%s credits.}
+Y0534 {Do you wish to buy a planet(Y/N) [N]? }
+Y0535 {Use how many ground forces? You have%s. [0] }
+Y0536 {I'm sorry, but all planets are taken.}
+Y0537 {  -  %s made a planet: %s}
+Y0538 {Planet "%s" created with Genesis Device!}
+Y0539 {You have%s free cargo holds.}
+Y0540 {Time:%sPlanet command (?=help) [A]? }
+Y0541 {1 - Take Ore}
+Y0542 {2 - Take Organics}
+Y0543 {3 - Take Equipment}
+Y0544 {4 - Take Fighters}
+Y0545 {5 - Take Missiles}
+Y0546 {6 - Take Mines}
+Y0547 {9 - Take Plasma Bolts}
+Y0548 {A - Take <A>ll (Default)}
+Y0549 {B - Planet's <B>ank}
+Y0550 {D - <D>isplay Planet}
+Y0551 {F - Take/Leave Ground <F>orces}
+Y0552 {L - <L>eave Planet}
+Y0553 {N - Re-<N>ame Planet}
+Y0554 {T - <T>ransfer Cargo to Planet}
+Y0555 {! - Use Planet Thrusters}
+Y0556 {$ - Raise Productivity}
+Y0557 {<Take }
+Y0558 {Ore>}
+Y0559 {Organics)}
+Y0560 {Equipment)}
+Y0561 {Fighters)}
+Y0562 {Missiles)}
+Y0563 {Mines)}
+Y0564 {Plasma Bolts>}
+Y0565 {How much [%s ]? }
+Y0566 {You can't take that much!}
+Y0567 {<Take all>}
+Y0568 {Taking:}
+Y0569 {<Transfer items to planet>}
+Y0570 {Transfer which item?}
+Y0571 {[B] Plasma Bolts}
+Y0572 {[C] Cargo}
+Y0573 {[F] Fighters}
+Y0574 {[S] Missiles}
+Y0575 {[M] Mines}
+Y0576 {-=>}
+Y0577 {You don't have any cargo!}
+Y0578 {Cargo transferred!!}
+Y0579 {Plasma Bolts Transferred!}
+Y0580 {Missiles Transferred!}
+Y0581 {You have%s fighters. Transfer how many -=>}
+Y0582 {Fighters Transferred!}
+Y0583 {Mines Transferred!}
+Y0584 {Welcome to the intergalactic bank of %s!}
+Y0585 {How many credits do you want in the account?%s Available ->}
+Y0586 {We are a SAVINGS not a LOAN institution!}
+Y0587 {You don't have that many Credits!}
+Y0588 {You have%s credits on deposit at 1%% interest. }
+Y0589 {Have a nice day!}
+Y0590 {Productivity is increased by 1 Unit of EQU, ORG  & ORE for each 250 credits.}
+Y0591 {You have%s Credits.}
+Y0592 {Spend how much to raise productivity? -+> }
+Y0593 {You dont have that many credits!}
+Y0594 {Productivity increased by%s units of ORE, ORG & EQU!}
+Y0595 {Also increased: Fighters:%s}
+Y0596 {, Missiles:%s}
+Y0597 {, Mines:%s}
+Y0598 {, Plasma Bolts:%s}
+Y0599 {You can't re-name this planet!}
+Y0600 {What do you want to name this planet? -=>}
+Y0601 {I Don't think so!}
+Y0602 {"%s" Is this OK? (Y/n) [Y] ?}
+Y0603 {1) Exit Team menu}
+Y0604 {2) Create a Team}
+Y0605 {3) Join a Team}
+Y0606 {4) Quit a Team}
+Y0607 {5) Search for Team Members & Resources}
+Y0608 {6) Transfer Fighters to Defense Force}
+Y0609 {7) Banish a Team Member}
+Y0610 {8) Change Team Password}
+Y0611 {9) Change Team Name}
+Y0612 {Time:%sTeam Command? }
+Y0613 {Invalid Choice!}
+Y0614 {Entering a New Team...}
+Y0615 {%s] %s}
+Y0616 {Which team do you wish to join (0=quit)? }
+Y0617 {Are you sure you wish to quit your team? [N] }
+Y0618 {Name                                     Sector}
+Y0619 {====================                     ======}
+Y0620 {Defending;}
+Y0621 {Planets;}
+Y0622 {None Found}
+Y0623 {There IS no defense force here!}
+Y0624 {That team is dead!}
+Y0625 {The Team you picked is full!!}
+Y0626 {Team #%s: %s}
+Y0627 {Please enter Password to Join Team? }
+Y0628 {You have been removed from Team play}
+Y0629 {You have%s fighters.}
+Y0630 {There are%s fighters here.}
+Y0631 {How many fighters do you wish to transfer? }
+Y0632 {Banish %s (Y/[N])? }
+Y0633 {End of List}
+Y0634 {%s Created Team%s -=- %s}
+Y0635 {Team number [%s ] [%s] CREATED!}
+Y0636 {Invalid Password entered!}
+Y0637 {%s Joined Team%s}
+Y0638 {Your Team info has been recorded!  Have fun!}
+Y0639 {Fighters transferred!}
+Y0640 {Pick a name for your Team (41 chars. max)? }
+Y0641 {Team names MUST more than 2 letters!}
+Y0642 {Please Pick a Password for your Team. (4 Chars.) :}
+Y0643 {Password MUST be 4 characters!}
+Y0644 {REMEMBER YOUR TEAM PASSWORD SO OTHERS CAN JOIN! -+> %s}
+Y0645 {<Computer activated>}
+Y0646 { Computer commands:}
+Y0647 { 1) Exit Computer}
+Y0648 { 2) Port Report}
+Y0649 { 3) Autopilot}
+Y0650 { 4) Rank Teams & Players}
+Y0651 { 5) Send Radio Message}
+Y0652 { 6) Radio Message Log}
+Y0653 { 7) Set autopilot Sectors to Avoid}
+Y0654 { 8) Galactic Newspaper}
+Y0655 { 9) Planet Report}
+Y0656 {10) Path Finder}
+Y0657 {11) Fighter Finder (Yours)}
+Y0658 {12) Port(s) Treasury Report}
+Y0659 {13) Planet Finder (Yours)}
+Y0660 {14) Find Nearest Ports}
+Y0661 {15) Show Active Spies}
+Y0662 {16) Find Port Pairs}
+Y0663 {17) Check Profits of Adjacent Ports}
+Y0664 {Time:%sComputer command (?=help)? }
+Y0665 {Show buying/selling [1] Equ, [2] Org, [3] Ore,}
+Y0666 {[Y] Your Ports, [T] Team's Ports, [E] Enemy Ports}
+Y0667 {[U] Un-owned Ports OR [A] All Ports ? -=> [A] }
+Y0668 {You dont belong to a team!}
+Y0669 {You dont own any!}
+Y0670 {Find ports [B] Buying or [S] Selling %s -=> }
+Y0671 {You may set the autopilot to avoid up to 30 sectors}
+Y0672 {Current sectors to avoid are:}
+Y0673 {[%s ]  -=> %s}
+Y0674 {Enter the number of the slot to change [1 - 30]: }
+Y0675 {Enter the sector you wish to avoid [1 -%s] (0 to clear): }
+Y0676 {Don't BREAK the 'ON' button!}
+Y0677 {Does not compute}
+Y0678 {Sector%s }
+Y0679 {Sector%s now locked out.}
+Y0680 {Sector%s now available.}
+Y0681 {Do you want to read [T]oday's or [Y]esterday's news? [T/Y] -=> }
+Y0682 {Enter sector number port is in -=> }
+Y0683 {Invalid sector number! Range is 1 -%s}
+Y0684 {Enter start for path search? }
+Y0685 {What sector do you want to go to? }
+Y0686 {Course will take%s turns.}
+Y0687 {Not enough turns left to autopilot this course!}
+Y0688 {Enter course into autopilot? (Y/[N])}
+Y0689 {Autopilot Engaged.}
+Y0690 {Enter 'O' to see OLD scoreboard or press [ENTER] for UPDATED one. -=>}
+Y0691 {P l a y e r  R a n k i n g s}
+Y0692 {%s [Y]? }
+Y0693 {What sector number is the planet in? }
+Y0694 {Valid sector numbers are from 1 to%s.}
+Y0695 {Planet: %s -*- Ground Forces:%s}
+Y0696 {Searching;}
+Y0697 { Sector}
+Y0698 {Amount}
+Y0699 {--------*--------}
+Y0700 { NONE found!}
+Y0701 {<Computer deactivated>}
+Y0702 {You do not have any spies!}
+Y0703 {Spy #%s will hunt in sector%s.}
+Y0704 {It has been written that one day a Trader Baron will rise up}
+Y0705 {and wipe the universe clean of the evil that infests it.}
+Y0706 {Are you that Trader %s [y/N]}
+Y0707 {*FUNCTION DISABLED*}
+Y0708 {You are not up to the challenge. You must own%s ports before you are powerful}
+Y0709 {enough to initiate Genesis. You are%s short of fulfilling the prophesy.}
+Y0710 {...and so it was written, that one day a trader baron would emerge who}
+Y0711 {would wipe away the all of the evil in the universe.....}
+Y0712 {Do you want instructions (Y/N) [N]? }
+Y0713 {Warming up sub-space radio.}
+Y0714 {Send a message to who? (search string) or 'ALL' or 'TEAM'? }
+Y0715 {You Don't belong to a team!}
+Y0716 {This will be a broadcast message to ALL players}
+Y0717 {Tuning in to %s's frequency.}
+Y0718 {   Due to the distances involved, messages are limited to 20 lines.}
+Y0719 {Message full!}
+Y0720 {[L] List [S] Send [A] Abort [C] Continue [E] Edit -=> }
+Y0721 {Are you sure? [y/N]}
+Y0722 {  -  Message from: %s}
+Y0723 {  -  %s}
+Y0724 {Transmission successful!}
+Y0725 {Edit Which line? (1 -%s) -=> }
+Y0726 {INVALID LINE NUMBER!}
+Y0727 {Line%s reads:}
+Y0728 {"%s"}
+Y0729 {Replace what section? -=> }
+Y0730 {"%s" NOT FOUND in line%s!}
+Y0731 {Replace it with what? -=> }
+Y0732 {Line%s now reads:}
+Y0733 {Is this OK? [Y/N]? -=> }
+Y0734 {Change Saved!}
+Y0735 {CANCELED!}
+Y0736 {Cntl-X to Stop}
+Y0737 {*** GAME FILE [%s] NOT FOUND! ***}
+Y0738 {Hi %s!  This is %s,}
+Y0739 {USER FELL ASLEEP!\007}
+Y0740 {\007\007\007TIME LIMIT EXCEEDED!\007\007\007}
+Y0741 {Yankee Trader is in use on another node. Try again later.}
+Y0742 {Another ship is docked here.}
+Y0743 {Another ship is on the surface.}
+Y0744 {All team numbers are in use.}
+Y0745 {Course lost.}
+Y0746 {  -  Xannor group%s lost its course.}
+Y0747 {Version 3.6 * YT * Compiled 03/16/94}
+Y0748 {Ore..........}
+Y0749 {Organics.....}
+Y0750 {Equipment....}
+Y0751 {Fighters.....}
+Y0752 {Missiles.....}
+Y0753 {Mines........}
+Y0754 {Credits......}
+Y0755 {Forces.......}
+Y0756 {Plasma bolts.}
+Y0757 {No information available.}
+Y0758 {Working. }
+Y0759 {Not found.}
+Y0760 {Sorry but you have no turns left.}
+Y0761 {Searching my records for your name.}
+Y0762 {Invalid command.}
+Y0763 {any number between 2 and 20. Example: your command/R20}
+Y0764 {You can't get there from here.}
+Y0765 {Your Alias has been recorded. Have fun!}
+Y0766 {Alas, today is not the day that the prophesy will be fullfilled.}
+Y0767 {=============  ============   ========  ==========}
+Y0768 {Landing...}
+Y0769 {Planets cost 25000 credits.}
+Y0770 {You're too poor to buy one.}
+Y0771 {One has to be destroyed before you can buy a planet.}
+Y0772 {To increase productivity on your new planet, spend credits [$] on it.}
+Y0773 {They don't have that many.}
+Y0774 {----------------------*--------*------------}
+Y0775 {=======       =========   =========   ========   ====}
+Y0776 {What a shame.. it's a nice port!}
+Y0777 {buy}
+Y0778 {Ore}
+Y0779 {You have to defeat the fighters before you can enter this sector.}
+Y0780 {You don't have any fighters.}
+Y0781 {There are no other ships in this sector.}
+Y0782 {Locating Team Members, Planets & Defenses.}
+Y0783 {Done. Now change your Team Password!}
+Y0784 {** The Prophesy has been fulfilled by %s!! **}
+Y0785 {NO YESTERDAY'S NEWS TO READ!}
+Y0786 {**********************}
+Y0787 {**                  **}
+Y0788 {** Game Initialized **}
+Y0789 { *** Cloaking Device Energy Expired for %s!}
+Y0790 {Your cloaking energy ran out at %s on %s!}
+Y0791 { *** %s deleted from game}
+Y0792 { ***%s ports contracted the plague and lost productivity! ***}
+Y0793 {  -  %s has struck planet %s as a result of overcrowding!}
+Y0794 {CIVIL WAR}
+Y0795 {A PLAGUE}
+Y0796 {  -  Productivity reduced from%s units to%s units!}
+Y0797 {  -  Ground forces reduced from%s to%s units!}
+Y0798 {  - %s credits were spent putting down the insurrection!}
+Y0799 {  -  The Wanderer is missing or has been destroyed!}
+Y0800 {  -  The Wanderer regenerated with P.H.O.E.N.I.X. device!}
+Y0801 {  -  The Xannor have made a Planet!}
+Y0802 {The Xannor home base now has a planet!}
+Y0803 {*** Error - Sector path not found - from sector%s to sector %s}
+Y0804 {Ha! We kilt%s of yoor fyterz hoo-man slyme!}
+Y0805 {Peh! Whee maik yoor wheak sheeldz%s unitz!}
+Y0806 { *** %s: lost%s, dstrd%s}
+Y0807 { (Xannor Lost) - Shields:%s}
+Y0808 { (Player Killed)}
+Y0809 {HA! We kilt yoo yoo hoo-man slyme bull!}
+Y0810 { ***%s Xannor attacked the planet "%s"}
+Y0811 { *** Planet "%s"}
+Y0812 { *** Xannor fighters}
+Y0813 {%s destroyed!}
+Y0814 { ***%s Xannor hit sector mines in sector%s!}
+Y0815 { *** The Xannor were killed!}
+Y0816 { *** Lost a total of%s fighters!}
+Y0817 { *** Mercenaries}
+Y0818 {: lost%s, dstrd%s (}
+Y0819 {Plyr ftrs dstrd)}
+Y0820 {Xannor ftrs dstrd)}
+Y0821 {The Mercenaries}
+Y0822 { *** The Xannor are attempting to reclaim their base from %s!}
+Y0823 { *** Successful!}
+Y0824 { *** Failed!}
+Y0825 { *** The Xannor have MOVED their Headquarters! ***\007}
+Y0826 {  -  Xannor report:}
+Y0827 {Calculated Dynamic Xannor Regeneration is%s fighters.}
+Y0828 { *** Xannor REVENGE! ***\007}
+Y0829 {  -  The goverment has collected%s credits tax from the ports.}
+Y0830 {  -  The Mercenaries have built a home base using a captured Genesis Device!}
+Y0831 {  -  The government has hired%s mercenaries to help Fight the Xannor!}
+Y0832 {  - %s fighters in sector%s belonging to %s joined the mercs!}
+Y0833 { ***%s mercenaries hit sector mines in sector%s!}
+Y0834 { *** The mercenariers were killed!}
+Y0835 {  - %s Mercenaries captured planet %s!}
+Y0836 {  - %s Mercenaries taking%s fighters from planet %s!}
+Y0837 {The Xannor}
+Y0838 { ***%s Mercenaries joined %s's Defense force in Sector%s!}
+Y0839 { ***%s of our boys joined your defense force in Sector%s!}
+Y0840 { ***%s Mercenaries attacking%s fighters beloning to %s!}
+Y0841 { *** The Mercenaries %s}
+Y0842 {Won!}
+Y0843 {Lost!}
+Y0844 {%s's Planet}
+Y0845 { *** %s won a PLANET in the SUPER LOTTERY!!!!!\007}
+Y0846 {\007You won a PLANET in the SUPER-LOTTERY! Look in sector%s!\007}
+Y0847 {%s %s: Maintenance Program Ran %s}
+Y0848 {  -  Mercenary Report:}
+Y0849 {S%s}
+Y0850 {B%s}
+Y0851 {      %sK  }
+Y0852 {Equ}
+Y0853 {Org}
+Y0854 {All}
+Y0855 {YOU}
+Y0856 {s}

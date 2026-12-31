@@ -1,0 +1,58 @@
+      __  __            __                ______               __
+      \ \/ /___ _____  / /_____  ___     /_  __/________ _____/ /__  _____
+       \  / __ `/ __ \/ //_/ _ \/ _ \     / / / ___/ __ `/ __  / _ \/ ___/
+       / / /_/ / / / / ,< /  __/  __/    / / / /  / /_/ / /_/ /  __/ /
+      /_/\__,_/_/ /_/_/|_|\___/\___/    /_/ /_/   \__,_/\__,_/\___/_/
+
+                                  Version 3.6
+                             By: Alan D. Davenport
+                    Copyright (C) 2026 Elwynor Technologies
+
+
+Yankee Trader 3.6 for Windows (64-bit)
+
+Setting up
+----------
+Needs 64-bit Windows 10 or later.
+
+1. Put all the files into a directory of their own where the BBS may write.
+2. Open a command prompt there and run YT-INIT.  It makes a new game and runs
+   YTMAINT.
+3. Run YTCONFIG to change the settings of the game.
+4. Run YTMAINT once a day, for instance as a nightly event of the BBS.
+5. LOCAL starts a game in this window without a BBS.
+
+YTSYSOP.DOC and YTINSTR.DOC are the original manuals; what they say about
+memory, serial ports and BRUN30.EXE is for DOS.
+
+Running it from the BBS
+-----------------------
+    YT DROPFILE [-nolock]
+
+DROPFILE is DOOR32.SYS with its path, for a caller on a socket (type 2 in its
+first line).  The BBS must start the door in the directory of the game and let
+it inherit the socket.  Example, where %1 is the directory of the node:
+
+    cd /d C:\DOORS\YT
+    YT %1\DOOR32.SYS
+
+The caller stays connected when the door ends.  DORINFO1.DEF and DOOR.SYS are
+for games at this machine only, because serial ports are not supported.
+
+Differences from the original
+-----------------------------
+The game, its texts, its data files and its bugs are those of version 3.6 of
+16 March 1994.  You can use a game of the DOS original, and go back.  Do not
+run the original and this version on the same directory at the same time.
+
+- There is no registration any more.  YT.REG and what YTSYSOP.DOC says about
+  registering and about BRUN30.EXE do not apply.
+- Only one copy runs at a time on a directory.  A second caller is told to try
+  again later.  -nolock turns this off; two callers can then damage the game.
+- F8 (time) and F10 (chat) work at the next prompt or pause.
+- "Initiate Genesis" builds the new universe itself.  RMT-INIT is for you.
+- There is no sound at this machine.  The caller still gets the music.
+
+License
+-------
+AGPL v3, see LICENSE.txt.  Contributions: see CONTRIBUTING.txt.

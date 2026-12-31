@@ -1,0 +1,61 @@
+      __  __            __                ______               __
+      \ \/ /___ _____  / /_____  ___     /_  __/________ _____/ /__  _____
+       \  / __ `/ __ \/ //_/ _ \/ _ \     / / / ___/ __ `/ __  / _ \/ ___/
+       / / /_/ / / / / ,< /  __/  __/    / / / /  / /_/ / /_/ /  __/ /
+      /_/\__,_/_/ /_/_/|_|\___/\___/    /_/ /_/   \__,_/\__,_/\___/_/
+
+                                  Version 3.6
+                             By: Alan D. Davenport
+                    Copyright (C) 2026 Elwynor Technologies
+
+
+Yankee Trader 3.6 for Linux (x86-64)
+
+Setting up
+----------
+The programs were built on a recent Linux and need its C library.
+
+1. Unpack everything into a directory of its own where the BBS may write.
+2. Go there and run ./YT-INIT.  It makes a new game and runs YTMAINT.
+3. Run ./YTCONFIG to change the settings of the game.
+4. Run ./YTMAINT once a day, for instance from cron:
+       5 0 * * *  cd /home/bbs/doors/yt && ./YTMAINT < /dev/null
+5. ./LOCAL starts a game in this terminal without a BBS.  Use a UTF-8 terminal
+   of 80 columns and 25 lines or more.
+
+YTSYSOP.DOC and YTINSTR.DOC are the original manuals; what they say about
+memory, serial ports and BRUN30.EXE is for DOS.
+
+Running it from the BBS
+-----------------------
+    ./YT DROPFILE [-stdio] [-nolock]
+
+DROPFILE is DOOR32.SYS, DORINFO1.DEF or DOOR.SYS with its path.  The BBS must
+start the door in the directory of the game.
+
+- With DOOR32.SYS and a caller on a socket (type 2 in its first line) the door
+  uses the socket, which it must inherit.
+- With -stdio the caller is on standard input and output, as most BBS programs
+  on Linux run a door:
+       cd /home/bbs/doors/yt && ./YT /home/bbs/node1/DORINFO1.DEF -stdio
+
+The caller gets IBM characters (code page 437) and stays connected when the
+door ends.  File names of the game may be in upper or lower case.
+
+Differences from the original
+-----------------------------
+The game, its texts, its data files and its bugs are those of version 3.6 of
+16 March 1994.  You can use a game of the DOS original, and go back.  Do not
+run the original and this version on the same directory at the same time.
+
+- There is no registration any more.  YT.REG and what YTSYSOP.DOC says about
+  registering and about BRUN30.EXE do not apply.
+- Only one copy runs at a time on a directory.  A second caller is told to try
+  again later.  -nolock turns this off; two callers can then damage the game.
+- F8 (time) and F10 (chat) work at the next prompt or pause.
+- "Initiate Genesis" builds the new universe itself.  RMT-INIT is for you.
+- There is no sound at this machine.  The caller still gets the music.
+
+License
+-------
+AGPL v3, see LICENSE.txt.  Contributions: see CONTRIBUTING.txt.

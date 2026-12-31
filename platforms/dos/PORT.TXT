@@ -1,0 +1,56 @@
+      __  __            __                ______               __
+      \ \/ /___ _____  / /_____  ___     /_  __/________ _____/ /__  _____
+       \  / __ `/ __ \/ //_/ _ \/ _ \     / / / ___/ __ `/ __  / _ \/ ___/
+       / / /_/ / / / / ,< /  __/  __/    / / / /  / /_/ / /_/ /  __/ /
+      /_/\__,_/_/ /_/_/|_|\___/\___/    /_/ /_/   \__,_/\__,_/\___/_/
+
+                                  Version 3.6
+                             By: Alan D. Davenport
+                    Copyright (C) 2026 Elwynor Technologies
+
+
+Yankee Trader 3.6 for DOS
+
+Setting up
+----------
+Needs DOS 3.3 or later and about 450 KB of free memory.
+
+1. Put all the files into a directory of their own.
+2. Run YT-INIT there.  It makes a new game and runs YTMAINT.
+3. Run YTCONFIG to change the settings of the game.
+4. Run YTMAINT once a day from the maintenance batch file of the BBS.
+5. LOCAL starts a game at this machine without a BBS.
+
+YTSYSOP.DOC and YTINSTR.DOC are the original manuals.
+
+Running it from the BBS
+-----------------------
+    YT DROPFILE [-nolock]
+
+DROPFILE is DORINFO1.DEF or DOOR.SYS with its path.  Change to the directory
+of the game first:
+
+    CD \YT
+    YT C:\BBS\DORINFO1.DEF
+
+The caller is on COM1 to COM4.  A FOSSIL driver is used if one is loaded.
+Without one the door uses the serial port itself, at the speed the BBS has set.
+It never hangs up.
+
+Differences from the original
+-----------------------------
+The game, its texts, its data files and its bugs are those of version 3.6 of
+16 March 1994.  You can use a game of the DOS original, and go back.  Do not
+run the original and this version on the same directory at the same time.
+
+- There is no registration any more.  YT.REG and what YTSYSOP.DOC says about
+  registering and about BRUN30.EXE do not apply.
+- Only one copy runs at a time on a directory.  A second caller is told to try
+  again later.  -nolock turns this off; two callers can then damage the game.
+- F8 (time) and F10 (chat) work at the next prompt or pause.
+- "Initiate Genesis" builds the new universe itself.  RMT-INIT is for you.
+- The lock for one copy at a time needs SHARE, or a network drive.
+
+License
+-------
+AGPL v3, see LICENSE.txt.  Contributions: see CONTRIBUTING.txt.
