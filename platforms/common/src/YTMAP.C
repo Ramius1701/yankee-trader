@@ -721,6 +721,7 @@ LONG *hazard)
           nfig = s->rec.sec.figs;
           yt_fmt(s,s->scwrn_fmsg,sizeof(s->scwrn_fmsg),Y0067,strd(nfig));
           ow = (LONG)s->rec.sec.figown;
+          s->tmate = FALSE;            /* it is from an earlier check        */
           if (ow == -1) {
                ytu_cat(s->scwrn_fmsg,sizeof(s->scwrn_fmsg),yt_msg(s,Y0054));
           }
