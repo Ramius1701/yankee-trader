@@ -254,8 +254,6 @@ SHORT
 st_buy_yn(                             /* answer: YT.BAS 772                 */
 YTSES *s)
 {
-     CHAR soldm[LINSIZ];
-
      if (strcmp(s->io,"Y") == 0) {
           yt_blank(s);
           ytu_copy(s->io,sizeof(s->io),yt_msg(s,Y0447));
@@ -264,20 +262,10 @@ YTSES *s)
           yt_says(s,s->io);
           get_record(s,s->prtrec);
           if (s->prtown != 0) {
-               s->itcost = s->rec.prt.treas;
                yt_blank(s);
                s->hi = 1;
                yt_fmt(s,s->io,sizeof(s->io),Y0448,s->oname);
                yt_says(s,s->io);
-               get_player(s,s->prtown);
-               s->rec.plr.credits = dtos((DOUBLE)s->itcost
-                    + s->rec.plr.credits + s->prtcst);
-               s->rec.plr.ports = ssub(s->rec.plr.ports,1.0f);
-               put_player(s,s->prtown);
-               yt_fmt(s,soldm,sizeof(soldm),Y0449,s->alias,s->ws,
-                    strs((FLOAT)s->cursec),strd(s->prtcst));
-               msg_add(s,s->prtown,-2,soldm);
-               get_record(s,s->prtrec);
           }
           if (s->prtrec - s->secend > 1) {
                s->ret_prtnam = S_BUY_DONE;
@@ -296,7 +284,22 @@ SHORT
 st_buy_done(                           /* YT.BAS 794                         */
 YTSES *s)
 {
+     CHAR soldm[LINSIZ];
+
      get_record(s,s->prtrec);
+     if (s->prtown != 0) {             /* paid now and not before the name   */
+                                       /*     prompt: the buyer can hang up  */
+          s->itcost = s->rec.prt.treas;
+          get_player(s,s->prtown);
+          s->rec.plr.credits = dtos((DOUBLE)s->itcost + s->rec.plr.credits
+               + s->prtcst);
+          s->rec.plr.ports = ssub(s->rec.plr.ports,1.0f);
+          put_player(s,s->prtown);
+          yt_fmt(s,soldm,sizeof(soldm),Y0449,s->alias,s->ws,
+               strs((FLOAT)s->cursec),strd(s->prtcst));
+          msg_add(s,s->prtown,-2,soldm);
+          get_record(s,s->prtrec);
+     }
      s->rec.prt.owner = (FLOAT)s->me;
      s->rec.prt.treas = 0.0f;
      put_record(s,s->prtrec);
