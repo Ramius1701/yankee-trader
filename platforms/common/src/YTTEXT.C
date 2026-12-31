@@ -300,21 +300,6 @@ LONG n)
      return floor(qd_to(&r));
 }
 
-FLOAT
-dlow(                                  /* the low half of a stored double,   */
-DOUBLE d)                              /*   read as if it were a single      */
-{
-     YTDBL q;
-     UCHAR b[4];
-
-     qd_from(&q,d);
-     b[0] = (UCHAR)(q.m[0] >> 8);
-     b[1] = (UCHAR)(q.m[1] & 0xFF);
-     b[2] = (UCHAR)(q.m[1] >> 8);
-     b[3] = (UCHAR)(q.m[2] & 0xFF);
-     return mbf2s(b);
-}
-
 /* ---- Output routines ---------------------------------------------------- */
 
 /* Each of these builds a text from the message table and hands it to the    */

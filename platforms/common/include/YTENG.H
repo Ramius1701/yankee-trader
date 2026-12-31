@@ -178,6 +178,5 @@ FLOAT spow(FLOAT a,FLOAT b);
 FLOAT sabs(FLOAT f);
 SHORT ssgn(FLOAT f);
 DOUBLE dintq(DOUBLE d,LONG n);         /* INT(d * 1/n), 1/n rounded          */
-FLOAT dlow(DOUBLE d);                  /* low half of it read as a single    */
 
 #endif                                 /* YTENG_H                            */

@@ -845,7 +845,7 @@ YTSES *s)
           }
      }
      if (s->kills > 0.0) {
-          yt_figms(s,dlow(s->kills),s->target);
+          yt_figms(s,dtos(s->kills),s->target);
      }
      yt_getme(s);
      afigs = afigs - s->lost;
